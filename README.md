@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.png" alt="rank-extension-ts" width="640"></p>
+
 # rank-extension-ts
 
 Add a voting system to social media platforms that cannot be influenced by Big Tech
